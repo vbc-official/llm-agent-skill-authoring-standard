@@ -1,0 +1,17 @@
+{
+  "name": "llm-agent-skill-authoring-standard",
+  "displayName": "Authoring Progressive-Disclosure Agent Skills That Trigger Reliably (Viết Agent Skill chuẩn Progressive-Disclosure kích hoạt chính xác)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-agent-skill-authoring-standard",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Authoring Progressive-Disclosure Agent Skills That Trigger Reliably | Viết Agent Skill chuẩn Progressive-Disclosure kích hoạt chính xác - Biên soạn skill SKILL.md dạng mô-đun hé lộ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-agent-skill-authoring-standard (Viết Agent Skill chuẩn Progressive-Disclosure kích hoạt chính xác) to my current task",
+    "Validate inputs and checklist for llm-agent-skill-authoring-standard"
+  ]
+}
